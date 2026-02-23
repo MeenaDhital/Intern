@@ -1,0 +1,11 @@
+
+/packages/
+riderModule.iml
+/_ReSharper.Caches/
+obj/
+debug/
+release/
+.idea
+bin/
+appsettings.Development.json
+
